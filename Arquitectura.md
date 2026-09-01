@@ -5,7 +5,7 @@
 ---
 
 ## Mapa del Ecosistema
-                ┌─────────────────────────────────┐
+                                ┌─────────────────────────────────┐
                 │      FLUX CORE BACKEND           │
                 │   Laravel 10 | Multi-tenant      │
                 │   OAuth2 Passport | PostgreSQL   │
